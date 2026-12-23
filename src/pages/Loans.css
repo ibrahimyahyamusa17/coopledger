@@ -1,0 +1,145 @@
+/* ==============================
+   LOANS PAGE
+============================== */
+
+.loans-page {
+  width: 100%;
+  padding: 20px;
+}
+
+.loans-page > h1 {
+  font-size: 26px;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.loans-page > p {
+  color: #6b7280;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.loan-section {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  border: 1px solid #e5e7eb;
+}
+
+.loan-section h2 {
+  font-size: 19px;
+  color: #1f2937;
+  margin-bottom: 18px;
+}
+
+/* ==============================
+   LOAN SUMMARY CARDS
+============================== */
+
+.loan-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.loan-stat-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+}
+
+.loan-stat-card h3 {
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.loan-stat-card h2 {
+  color: #1f2937;
+  font-size: 23px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ==============================
+   LOAN REPAYMENT HISTORY CONTROLS
+============================== */
+
+.loan-history-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.loan-history-controls input,
+.loan-history-controls select {
+  height: 42px;
+  padding: 0 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #374151;
+  font-size: 14px;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.loan-history-controls input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.loan-history-controls select {
+  width: 165px;
+  cursor: pointer;
+}
+
+.loan-history-controls input:focus,
+.loan-history-controls select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.loan-history-controls input::placeholder {
+  color: #9ca3af;
+}
+
+/* Smaller screens */
+@media (max-width: 768px) {
+  .loan-history-controls {
+    flex-wrap: wrap;
+  }
+
+  .loan-history-controls input {
+    flex: 1 1 100%;
+  }
+
+  .loan-history-controls select {
+    flex: 1;
+    width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .loan-history-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .loan-history-controls input,
+  .loan-history-controls select {
+    width: 100%;
+    min-width: 0;
+    flex: none;
+  }
+}

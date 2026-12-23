@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+supabase/.temp/
+supabase/.branches/
+
+.vscode/
+
+# Local development and audit files
+/coopledger-schema-check.sql
+/download-snippets.ps1
+supabase/snippets/

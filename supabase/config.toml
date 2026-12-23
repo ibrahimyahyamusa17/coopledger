@@ -1,0 +1,43 @@
+project_id = "coopledger-demo"
+
+[api]
+enabled = true
+port = 55321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 55322
+shadow_port = 55320
+major_version = 17
+
+[studio]
+enabled = true
+port = 55323
+
+[local_smtp]
+enabled = true
+port = 55324
+
+[analytics]
+enabled = true
+port = 55327
+backend = "postgres"
+
+[edge_runtime]
+enabled = true
+inspector_port = 55383
+policy = "per_worker"
+
+[functions.manage-member-account]
+enabled = true
+verify_jwt = true
+import_map = "./functions/manage-member-account/deno.json"
+entrypoint = "./functions/manage-member-account/index.ts"
+
+[functions.member-login]
+enabled = true
+verify_jwt = false
+import_map = "./functions/member-login/deno.json"
+entrypoint = "./functions/member-login/index.ts"
