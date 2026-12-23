@@ -80,7 +80,7 @@ I designed and developed the application, implemented its frontend and backend w
 
 ## Project Status
 
-Developed as a practical cooperative management system. This repository is a portfolio presentation and does not contain the original application's source code or production database.
+Developed as a practical cooperative management system. This repository contains the CoopLedger portfolio implementation and its application source code. It is intended for demonstration and review; it does not include production credentials, live member records, or a production database.
 
 ## Important Notice
 
