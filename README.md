@@ -1,23 +1,46 @@
 # CoopLedger – Cooperative Management System
 
-A full-stack web application designed to streamline cooperative administration, member record management, savings, loans, commodity requests, payroll deductions and financial reporting.
+A full-stack cooperative management system built to support cooperative administration, member record management, savings, loans, commodity requests, payroll deductions, and financial reporting.
 
 ## Project Overview
 
-CoopLedger is a portfolio presentation of a cooperative management system developed to support day-to-day administrative operations and provide members with access to their personal cooperative records.
+CoopLedger is a portfolio presentation of a cooperative management system developed to support day-to-day administrative operations while giving members access to their personal cooperative records.
 
-The platform provides separate administrative and member experiences, with administrative approval workflows and member self-service functionality.
+The platform provides separate administrative and member experiences, with controlled approval workflows and member self-service functionality.
 
 ## Key Features
 
 - **Dashboard:** Overview of cooperative activities and records.
-- **Member Management:** Member registration, account management and record tracking.
-- **Savings Management:** Contributions, withdrawal requests and transaction records.
-- **Loan Management:** Loan requests, approvals, disbursements and repayment tracking.
-- **Commodity Management:** Commodity requests, approvals, issuance and repayment tracking.
+- **Member Management:** Member registration, account management, and record tracking.
+- **Savings Management:** Contributions, withdrawal requests, and transaction records.
+- **Loan Management:** Loan requests, approvals, disbursements, and repayment tracking.
+- **Commodity Management:** Commodity requests, approvals, issuance, and repayment tracking.
 - **Payroll Management:** Payroll deduction imports and allocation to member obligations.
-- **Reports:** Filterable financial and operational reports with CSV exports.
-- **Member Portal:** Secure access to personal savings, loan and commodity records, with request submission.
+- **Reports:** Financial and operational reports with filtering and CSV exports.
+- **Member Portal:** Secure access to personal savings, loan, and commodity records, with request submission.
+
+## Application Screenshots
+
+### Dashboard
+![CoopLedger Dashboard](screenshots/dashboard.png)
+
+### Member Management
+![CoopLedger Members](screenshots/members.png)
+
+### Savings Management
+![CoopLedger Savings](screenshots/savings.png)
+
+### Loan Management
+![CoopLedger Loans](screenshots/loans.png)
+
+### Commodity Management
+![CoopLedger Commodity](screenshots/commodity.png)
+
+### Payroll Management
+![CoopLedger Payroll](screenshots/payroll.png)
+
+### Reports
+![CoopLedger Reports](screenshots/reports.png)
 
 ## Technologies Used
 
@@ -61,4 +84,4 @@ Developed as a practical cooperative management system. This repository is a por
 
 ## Important Notice
 
-This project presentation uses the name CoopLedger. It does not represent an independently deployed commercial service. Screenshots and demonstrations, if added, will use authorised, sanitised or sample data.
+This project presentation uses the name CoopLedger. It does not represent an independently deployed commercial service. Screenshots and demonstrations use authorised, sanitised, or sample data.
